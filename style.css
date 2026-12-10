@@ -17,3 +17,77 @@ body{font-family:'Urbanist',system-ui,-apple-system,'Segoe UI',sans-serif;backgr
 @media(max-width:700px){body{font-size:16px}.shell{width:calc(100% - 32px)}.hero{display:block;padding:40px 0 28px;min-height:auto}.hero h1{font-size:clamp(2.2rem,9.8vw,3.65rem);line-height:1.09;letter-spacing:-.04em}.hero-art{opacity:.15}.intro{font-size:1.04rem}.actions{margin-top:22px}.hero .micro{font-size:.8rem}.section{padding-top:48px}.science-grid{margin-top:18px;gap:9px}.science-card summary,.guide summary{padding:14px 12px;gap:9px;min-height:76px}.science-icon{width:31px;height:35px}.science-icon svg{width:25px;height:25px}.science-heading strong,.guide summary strong{font-size:1.12rem}.science-heading small,.guide summary small{font-size:.88rem}.science-body{padding:2px 16px 14px;gap:13px}.science-body p,.guide-content p{font-size:.98rem}.guide-content{padding:0 14px 15px}.guide-numbers{gap:9px}.guide-numbers>div{padding-left:9px}.tracker{grid-template-columns:1fr;gap:20px;padding:19px}.week-days{gap:4px}.week-day{font-size:.64rem}.day-toggle{min-height:44px;padding:0}.benefit-strip{padding:7px}.journey{padding:22px}.gallery{max-width:440px}.metal-title{transform-origin:center left}.dialog-inner .btn{font-size:1rem}}
 @media(max-width:350px){.week-days{gap:2px}.tracker{padding:13px}.science-card summary{padding:12px 9px}.hero h1{font-size:2.1rem}.guide-numbers{grid-template-columns:1fr}.benefit-strip small{font-size:.7rem}}
 @media(prefers-reduced-motion:reduce){.metal-title{animation:none!important;transform:none!important;filter:none}}
+
+/* V2.1 — central de experiências: navegação em camadas, sem poluição visual. */
+#hub-dialog{max-width:min(94vw,580px);width:100%;max-height:90dvh;background:#131f2b;scrollbar-width:thin;scrollbar-color:#536777 transparent;overscroll-behavior:contain}
+#hub-dialog [hidden]{display:none!important}.hub-top{position:sticky;top:0;z-index:2;background:#131f2b;padding:22px 26px 8px;min-height:65px}.hub-top .eyebrow{padding-right:48px;font-size:.75rem;margin:0}.hub-top .close{top:10px;right:12px}.hub-content{padding:0 26px 26px}.hub-content h2{font-size:clamp(1.8rem,5vw,2.25rem);font-weight:400;font-style:italic;line-height:1.12;margin:10px 0}.hub-content>p{color:#bac8d4;font-size:1rem;line-height:1.5;margin:0 0 18px}.hub-menu{display:grid;gap:8px}.hub-tile,.hub-resource{display:flex;align-items:center;text-align:left;width:100%;gap:12px;padding:12px 13px;background:#172632;border:1px solid #334554;border-radius:11px;color:#f3f6f9;min-height:64px;text-decoration:none;font:inherit;cursor:pointer}.hub-tile:hover,.hub-resource:hover{background:#203341;border-color:#4d91b4}.hub-icon{display:grid;place-items:center;flex:0 0 36px;width:36px;height:36px;border-radius:9px;color:#83d5fa;background:#10212d}.hub-icon svg{width:23px;height:23px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}.hub-tile-text,.hub-resource>span:not(.hub-icon){display:grid;gap:2px;flex:1;min-width:0}.hub-tile strong,.hub-resource strong{font-size:1.04rem;font-weight:600;line-height:1.2}.hub-tile small,.hub-resource small{font-size:.85rem;color:#b8c9d6;line-height:1.3}.hub-arrow,.hub-resource b{margin-left:auto;font-size:1.5rem;color:#79cff5;font-weight:400}.hub-back{font:inherit;color:#8bd6fa;background:none;border:0;padding:6px 0;min-height:44px;text-align:left;cursor:pointer;font-size:.9rem}.hub-panel{display:grid;gap:12px}.hub-panel label{font-size:1rem;font-weight:600}.hub-panel label small{font-weight:400;color:#a8bac8}.hub-panel select,.hub-panel input:not([type=checkbox]),.hub-panel textarea{background:#101a24;color:#f3f6f9;border:1px solid #526575;border-radius:9px;padding:11px 12px;font:inherit;width:100%;min-height:46px}.hub-panel textarea{resize:vertical}.hub-panel .btn{width:100%;text-decoration:none;justify-content:center;min-height:48px;text-align:center}.hub-panel .btn:disabled{opacity:.45;cursor:not-allowed}.hub-panel .whatsapp{background:#147a49;color:white;border-color:#28965d}.hub-message{background:#101b25;border-left:2px solid #5cbce8;padding:13px;border-radius:0 9px 9px 0;color:#d5e1eb;white-space:pre-wrap;overflow-wrap:anywhere;font-size:.95rem;line-height:1.5}.hub-note{font-size:.85rem;color:#aebfcd;line-height:1.5}.hub-social{display:flex;gap:12px;align-items:center;padding:14px;border:1px solid #334554;border-radius:10px}.hub-social p{font-size:.9rem;color:#bac8d4;margin-top:5px}.quiz-progress{display:flex;justify-content:space-between;color:#93d8f6;font-size:.9rem}.hub-panel #quiz-question{font-size:1.25rem;font-weight:600;line-height:1.35;margin:8px 0}.hub-panel #quiz-options{display:grid;gap:9px}.quiz-answer{font:inherit;min-height:50px;text-align:left;border-radius:9px;background:#1b2b38;border:1px solid #40576b;color:#f3f6f9;padding:13px;cursor:pointer}.quiz-answer.is-correct{border-color:#70c9a2;background:#17392f}.quiz-answer.is-incorrect{border-color:#e69e88;background:#402d2d}.quiz-answer:disabled{cursor:default;opacity:1}.hub-panel #quiz-finish,.hub-panel #detail-review{display:grid;gap:12px}.hub-panel h3{font-size:1.5rem;font-weight:600}.hub-panel form{display:grid;gap:9px}.hub-panel form label:not(:first-child){margin-top:5px}.hub-panel .hub-consent{display:flex;align-items:flex-start;gap:9px;font-weight:400;font-size:.9rem;line-height:1.4;padding:6px 0}.hub-consent input{accent-color:#27b4f0;width:20px;height:20px;flex-shrink:0;margin-top:2px}.hub-panel :focus-visible,.hub-tile:focus-visible,.hub-back:focus-visible{outline:2px solid #83d5fa;outline-offset:2px}.science-card{scroll-margin-top:24px}
+@media(max-width:600px){#hub-dialog{max-width:calc(100vw - 20px);max-height:calc(100dvh - 24px);border-radius:16px}.hub-top{padding:19px 16px 8px;min-height:59px}.hub-content{padding:0 16px 20px}.hub-tile,.hub-resource{padding:11px 10px;gap:10px}.hub-tile strong,.hub-resource strong{font-size:1rem}.hub-tile small,.hub-resource small{font-size:.82rem}.hub-icon{flex-basis:32px;width:32px;height:32px}.hub-icon svg{width:21px;height:21px}.hub-panel select,.hub-panel input:not([type=checkbox]),.hub-panel textarea{font-size:16px}}
+
+/* V2.2 — acabamento metálico animado: azul-marinho, azul luminoso e prata. */
+:root{
+  --line:#597282;
+  --frame:#536b7c;
+  --prism:linear-gradient(105deg,#123553 0%,#07538e 13%,#27b4f0 27%,#e5eef5 39%,#9fc6e1 46%,#147bb7 57%,#123553 73%,#27b4f0 85%,#e5eef5 94%,#123553 100%);
+}
+/* Contornos definidos, com o mesmo desenho arredondado da versão anterior. */
+.journey,.benefit-strip,.science-card,.guide,.tracker,.campaign,.closing,
+.hub-tile,.hub-resource,.hub-social,.goal-option,.quiz-answer{
+  position:relative;
+  border-color:var(--frame);
+}
+/* Faixa luminosa interna: não ocupa espaço, não intercepta toques. */
+.journey::before,.benefit-strip::before,.science-card::before,.guide::before,
+.tracker::before,.campaign::before,.closing::before,.hub-tile::before,
+.hub-resource::before,.hub-social::before,.goal-option::before,.quiz-answer::before,
+.dialog-inner::before,.hub-top::before{
+  content:"";
+  position:absolute;
+  left:11px;right:11px;top:0;
+  height:3px;
+  border-radius:0 0 4px 4px;
+  background:var(--prism);
+  background-size:240% 100%;
+  background-position:0% 50%;
+  box-shadow:0 1px 7px #27b4f055;
+  animation:proritmo-flow 3.8s linear infinite alternate;
+  pointer-events:none;
+  z-index:1;
+}
+.journey::before,.journey:nth-child(2)::before,.benefit-strip::before,.tracker::before,.closing::before{
+  height:4px;
+  background:var(--prism);
+  background-size:240% 100%;
+}
+.journey:nth-child(2)::before,.science-card:nth-child(even)::before,.hub-tile:nth-child(even)::before,.campaign:nth-child(2)::before{animation-delay:-1.9s}
+.hub-tile::before,.hub-resource::before,.hub-social::before,.goal-option::before,.quiz-answer::before{height:2px;left:9px;right:9px;box-shadow:0 1px 4px #27b4f040}
+.quiz-answer.is-correct{border-color:#70c9a2}.quiz-answer.is-incorrect{border-color:#e69e88}
+.science-card[open]{border-color:#78b9d8}.hub-tile:hover,.hub-resource:hover{border-color:#79cfff}
+dialog{border-color:#7890a2}.header{border-bottom-color:#4c6679}.footer{border-top:1px solid #4c6679}
+@keyframes proritmo-flow{from{background-position:0% 50%}to{background-position:100% 50%}}
+/* Pulso duplo inspirado no ritmo cardíaco: sem flashes abruptos. */
+.metal-title{
+  -webkit-text-stroke:.45px #c4d1dc;
+  background-image:linear-gradient(180deg,#e4eaf0 0%,#b4bec8 18%,#687785 37%,#303943 52%,#82939f 69%,#d9e5ee 90%,#9daab5 100%);
+  filter:brightness(1.05) drop-shadow(0 0 5px #b6d8ed44);
+  animation:proritmo-heartbeat 1.65s ease-in-out infinite;
+  --pulse-scale:1.023;
+}
+@keyframes proritmo-heartbeat{
+  0%,45%,100%{transform:scale(1);filter:brightness(1.05) drop-shadow(0 0 5px #b6d8ed44)}
+  16%{transform:scale(var(--pulse-scale));filter:brightness(1.42) drop-shadow(0 0 11px #9ddfff88)}
+  30%{transform:scale(1.012);filter:brightness(1.22) drop-shadow(0 0 8px #a9dcf66b)}
+  37%{transform:scale(1.017);filter:brightness(1.34) drop-shadow(0 0 10px #a9dcf680)}
+  66%{transform:scale(1.002);filter:brightness(1.09) drop-shadow(0 0 5px #b6d8ed44)}
+}
+@media(max-width:700px){.metal-title{--pulse-scale:1.014}.journey::before,.benefit-strip::before,.tracker::before,.closing::before{height:3px}}
+@media(prefers-reduced-motion:reduce){.metal-title{animation:none!important;transform:none!important;filter:brightness(1.05)} }
+html.effects-paused *,html.effects-paused *::before,html.effects-paused *::after{animation-play-state:paused!important}
+html.effects-paused .metal-title{animation:none!important;transform:none;filter:brightness(1.05)}
+.effects-toggle{color:#a8bbc9;background:transparent;border:1px solid #597282;border-radius:7px;padding:7px 10px;font-size:.75rem;min-height:44px;white-space:normal}
+.effects-toggle:hover{color:#f3f6f9;border-color:#79cfff}
+.footer{flex-wrap:wrap}
+
+/* V2.3 — logotipo original, acabamento prata apenas em Ritmo */
+.brand-image{display:flex;align-items:center;justify-content:center;flex-shrink:0;min-width:0}
+.brand-image img{display:block;width:clamp(190px,20vw,244px);height:auto;object-fit:contain}
+@media(max-width:700px){.brand-image img{width:clamp(164px,48vw,214px)}}
