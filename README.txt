@@ -1,23 +1,9 @@
-ACADEMIA PRORITMO — V1.1 | Mobile First
+ACADEMIA PRORITMO | V2.0 — MOVIMENTO & VIDA
 
-PUBLICAÇÃO NO GITHUB PAGES
-1. Extraia todos os arquivos do ZIP.
-2. Envie os arquivos (não a pasta) à raiz de um repositório GitHub.
-3. Em Settings > Pages, escolha Deploy from a branch, main e / (root). Salve.
-4. Abra o endereço informado pelo GitHub após a publicação.
+Publicação: extraia o ZIP e copie todos os seis arquivos para a raiz do seu repositório GitHub Pages, substituindo as versões anteriores. Não é necessário criar pastas. O index.html é o ponto de entrada.
 
-ARQUIVOS
-index.html: estrutura e conteúdo.
-style.css: identidade visual e responsividade.
-script.js: menu, jornadas, galeria, ampliação e compartilhamento.
-aerobico.webp e musculacao.webp: artes 900 x 1600 (9:16), otimizadas.
+Novidades: Urbanist (Google Fonts, com fonte de sistema como alternativa); efeito metálico com pulsação sutil e suporte a movimento reduzido; seção Ciência e Saúde expansível, com quatro temas e referências oficiais; referência semanal de atividade física; jornada de retorno com orientações opcionais; meta semanal pessoal salva no navegador; galeria vertical 9:16 e atendimento WhatsApp preservados.
 
-OBSERVAÇÕES
-Não depende de bibliotecas externas. Todas as imagens ficam na raiz.
-O site não tem cadastro, login ou integração com banco de dados.
-Na jornada de retorno, a primeira opção abre https://wa.me/5546999806801 com mensagem preenchida. O aluno confirma o envio no WhatsApp. As demais opções continuam locais.
-Compromissos pessoais ficam somente no navegador (localStorage).
-As imagens são criações ilustrativas inspiradas no ambiente interno, não fotografias reais.
-A marca tipográfica é uma interpretação da referência, não um arquivo oficial de logotipo.
-O compartilhamento de arquivo usa Web Share quando o navegador permite; caso contrário, oferece salvar a imagem.
-Nenhum depoimento, oferta, contato ou informação de frequência foi inventado.
+O WhatsApp abre uma mensagem que o aluno pode editar e enviar. Não há envio automático nem sistema de agendamento. Registro semanal e compromissos ficam no navegador, não sincronizam entre dispositivos e não são registros oficiais. A fonte externa depende de acesso ao Google Fonts; o site funciona com a alternativa local. Os conteúdos de saúde são educativos, não prescrições individuais. As artes são representações ilustrativas, não fotos da academia. O vídeo do Google Drive não foi incluído.
+
+Fontes de saúde: links para o Ministério da Saúde e CDC dentro da seção Ciência e Saúde.
