@@ -1,4 +1,4 @@
-ACADEMIA PRORITMO — V1.0 | Mobile First
+ACADEMIA PRORITMO — V1.1 | Mobile First
 
 PUBLICAÇÃO NO GITHUB PAGES
 1. Extraia todos os arquivos do ZIP.
@@ -14,7 +14,8 @@ aerobico.webp e musculacao.webp: artes 900 x 1600 (9:16), otimizadas.
 
 OBSERVAÇÕES
 Não depende de bibliotecas externas. Todas as imagens ficam na raiz.
-O site não tem cadastro, login, integração com banco de dados ou WhatsApp.
+O site não tem cadastro, login ou integração com banco de dados.
+Na jornada de retorno, a primeira opção abre https://wa.me/5546999806801 com mensagem preenchida. O aluno confirma o envio no WhatsApp. As demais opções continuam locais.
 Compromissos pessoais ficam somente no navegador (localStorage).
 As imagens são criações ilustrativas inspiradas no ambiente interno, não fotografias reais.
 A marca tipográfica é uma interpretação da referência, não um arquivo oficial de logotipo.
