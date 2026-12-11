@@ -8,7 +8,7 @@ $$('#nav a').forEach(a=>a.addEventListener('click',closeMenu));
 document.addEventListener('keydown',e=>{if(e.key==='Escape')closeMenu();});
 const paths={retorno:{title:'É tempo de recomeçar.',copy:'O retorno não precisa ser perfeito. Escolha um passo que faça sentido para você e converse com a equipe sobre a retomada gradual.',goals:['Conversar com a equipe sobre meu retorno','Escolher um momento pessoal para voltar à academia','Reorganizar minha rotina de atividades físicas']},constancia:{title:'Sua constância merece reconhecimento.',copy:'Cada vez que você escolhe se movimentar, reafirma o cuidado consigo. Celebre sua trajetória e escolha como continuar.',goals:['Manter minha rotina de treinos','Valorizar minhas pequenas conquistas','Revisar meus objetivos com um profissional']}};
 let activePath='retorno';const jd=$('#journey-dialog'), form=$('#goal-form'), result=$('#goal-result');
-const whatsappNumber='5546999806801';
+const whatsappNumber='5546999005993';
 const whatsappMessage='Olá! Acessei a página da Academia ProRitmo e estou interessado em retomar meus treinos. Gostaria de conversar com a equipe para organizar meu retorno às atividades físicas.';
 const goalSubmit=$('#goal-submit'), goalNote=$('#goal-note');
 function isWhatsApp(goal){return activePath==='retorno'&&goal===paths.retorno.goals[0];}
